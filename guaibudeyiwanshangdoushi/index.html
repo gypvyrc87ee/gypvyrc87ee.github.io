@@ -1,0 +1,695 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>怪不得一晚上都是碰碰胡_麻将碰碰胡技巧_碰碰胡牌型解析</title>
+<meta name="description" content="怪不得一晚上都是碰碰胡：解析麻将碰碰胡牌型的形成原理、留牌技巧与心理节奏，分享实战对局心得与常见误区，帮你在牌桌上更稳地判断碰碰胡机会。">
+<meta name="keywords" content="怪不得一晚上都是碰碰胡,碰碰胡,麻将牌型,碰碰胡技巧">
+<link rel="canonical" href="https://www.example.com/pengpenghu">
+<meta property="og:title" content="怪不得一晚上都是碰碰胡_麻将碰碰胡技巧_碰碰胡牌型解析">
+<meta property="og:description" content="解析麻将碰碰胡牌型的形成原理、留牌技巧与心理节奏，分享实战对局心得与常见误区。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "怪不得一晚上都是碰碰胡",
+  "url": "https://www.example.com/pengpenghu",
+  "description": "麻将碰碰胡牌型解析与实战心得分享站点",
+  "publisher": {
+    "@type": "Organization",
+    "name": "怪不得一晚上都是碰碰胡",
+    "logo": "https://www.example.com/logo.png"
+  },
+  "inLanguage": "zh-CN"
+}
+</script>
+<style>
+:root{
+  --brand:#1f5f8b;
+  --brand-deep:#14405f;
+  --accent:#c9772f;
+  --accent-soft:#f3e2cf;
+  --ink:#1d2b35;
+  --ink-soft:#4a5b68;
+  --bg:#f4f7f9;
+  --card:#ffffff;
+  --line:#dfe7ec;
+  --ok:#2e7d5b;
+  --radius:14px;
+  --shadow:0 6px 20px rgba(24,58,80,.08);
+  --maxw:1160px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px;}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 20px;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:16px;padding:12px 0;
+}
+.logo{
+  font-size:1.05rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand-deep);display:flex;align-items:center;gap:9px;
+}
+.logo .dot{
+  width:26px;height:26px;border-radius:8px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:inline-block;
+}
+.logo span.txt{border-bottom:2px solid var(--accent-soft);}
+nav ul{list-style:none;display:flex;gap:22px;margin:0;padding:0;}
+nav a{font-size:.94rem;font-weight:600;color:var(--ink-soft);padding:6px 2px;border-bottom:2px solid transparent;}
+nav a:hover,nav a:focus-visible{color:var(--brand);border-bottom-color:var(--accent);text-decoration:none;}
+.menu-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:8px 13px;font-size:.9rem;font-weight:700;cursor:pointer;
+}
+
+/* Hero */
+.hero{
+  background:linear-gradient(160deg,#e8f1f6 0%,#f7f3ec 100%);
+  border-bottom:1px solid var(--line);
+  padding:56px 0 48px;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:1.5px;
+  color:var(--brand-deep);background:#dceaf3;border-radius:999px;padding:5px 14px;margin-bottom:16px;
+}
+.hero h1{
+  font-size:clamp(1.7rem,3.6vw,2.65rem);
+  line-height:1.28;margin:0 0 16px;color:var(--brand-deep);font-weight:900;
+}
+.hero h1 em{font-style:normal;color:var(--accent);}
+.hero p.lead{font-size:1.03rem;color:var(--ink-soft);margin:0 0 26px;max-width:36em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;}
+.btn{
+  display:inline-block;padding:11px 22px;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:2px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:var(--shadow);}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--brand-deep);color:#fff;transform:translateY(-2px);text-decoration:none;}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--brand);}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:#eaf2f7;transform:translateY(-2px);text-decoration:none;}
+.hero-figure{
+  background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);
+  padding:14px;border:1px solid var(--line);
+}
+.hero-figure figcaption{font-size:.8rem;color:var(--ink-soft);margin-top:10px;text-align:center;}
+.hero-stats{display:flex;gap:26px;flex-wrap:wrap;margin-top:30px;}
+.hero-stats div strong{display:block;font-size:1.4rem;color:var(--brand-deep);}
+.hero-stats div span{font-size:.82rem;color:var(--ink-soft);}
+
+/* Section basics */
+section{padding:60px 0;}
+section:nth-of-type(even){background:#fff;}
+.section-head{max-width:46em;margin-bottom:34px;}
+.section-head h2{
+  font-size:clamp(1.35rem,2.6vw,1.9rem);color:var(--brand-deep);margin:0 0 12px;font-weight:900;
+  position:relative;padding-left:16px;
+}
+.section-head h2::before{
+  content:"";position:absolute;left:0;top:.28em;width:6px;height:1.1em;
+  background:linear-gradient(var(--accent),var(--brand));border-radius:3px;
+}
+.section-head p{color:var(--ink-soft);margin:0;}
+h3{font-size:1.1rem;color:var(--brand-deep);margin:0 0 10px;}
+
+/* Cards grid */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:24px;box-shadow:var(--shadow);
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover,.card:focus-within{
+  transform:translateY(-4px);
+  box-shadow:0 14px 30px rgba(24,58,80,.14);
+  border-color:#bfd4e2;
+}
+.card .tag{
+  display:inline-block;font-size:.72rem;font-weight:800;letter-spacing:1px;
+  color:var(--accent);background:var(--accent-soft);border-radius:6px;padding:3px 9px;margin-bottom:12px;
+}
+.card p{color:var(--ink-soft);margin:0 0 10px;font-size:.94rem;}
+.card ul{margin:8px 0 0;padding-left:19px;color:var(--ink-soft);font-size:.93rem;}
+.card ul li{margin-bottom:5px;}
+
+/* Article-ish long text */
+.prose p{color:var(--ink-soft);margin:0 0 16px;}
+.prose strong{color:var(--ink);}
+.pullquote{
+  border-left:4px solid var(--accent);background:var(--accent-soft);
+  padding:18px 22px;border-radius:0 var(--radius) var(--radius) 0;
+  color:var(--brand-deep);font-weight:700;margin:24px 0;
+}
+
+/* Filter + list */
+.filter-bar{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px;align-items:center;}
+.chip{
+  border:1.5px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:7px 17px;font-size:.88rem;font-weight:700;cursor:pointer;
+  transition:all .16s ease;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.filter-note{font-size:.85rem;color:var(--ink-soft);margin-left:auto;}
+.item-list{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;}
+.item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:22px;box-shadow:var(--shadow);transition:transform .18s ease,box-shadow .18s ease;
+}
+.item:hover{transform:translateY(-3px);box-shadow:0 12px 26px rgba(24,58,80,.12);}
+.item h3{font-size:1.02rem;}
+.item p{font-size:.92rem;color:var(--ink-soft);margin:0 0 12px;}
+.item .meta{font-size:.78rem;color:#7b8c99;letter-spacing:.4px;}
+.item.hide{display:none;}
+
+/* FAQ */
+.faq-item{border:1px solid var(--line);border-radius:var(--radius);background:#fff;margin-bottom:14px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:18px 22px;font-size:1rem;font-weight:700;color:var(--brand-deep);
+  display:flex;justify-content:space-between;align-items:center;gap:14px;
+}
+.faq-q:hover{background:#f2f7fa;}
+.faq-q .icon{
+  flex:0 0 auto;width:24px;height:24px;border-radius:50%;background:var(--accent-soft);
+  color:var(--accent);display:grid;place-items:center;font-weight:900;font-size:1rem;
+  transition:transform .2s ease;
+}
+.faq-q[aria-expanded="true"] .icon{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;}
+.faq-a p{margin:0;padding:0 22px 20px;color:var(--ink-soft);font-size:.94rem;}
+
+/* Interaction: like / fav / share */
+.action-row{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:22px;}
+.act-btn{
+  display:inline-flex;align-items:center;gap:7px;padding:9px 18px;border-radius:999px;
+  border:1.5px solid var(--line);background:#fff;color:var(--ink-soft);
+  font-size:.9rem;font-weight:700;cursor:pointer;transition:all .16s ease;
+}
+.act-btn:hover{border-color:var(--brand);color:var(--brand);transform:translateY(-1px);}
+.act-btn.liked{background:#fdeee2;border-color:var(--accent);color:#a55c1c;}
+.act-btn.saved{background:#e6f2ee;border-color:var(--ok);color:var(--ok);}
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,24px);
+  background:var(--brand-deep);color:#fff;padding:12px 24px;border-radius:999px;
+  font-size:.9rem;font-weight:600;box-shadow:0 10px 26px rgba(20,64,95,.35);
+  opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* Footer */
+.site-footer{background:var(--brand-deep);color:#cfe0eb;padding:52px 0 28px;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:34px;}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:14px;}
+.site-footer p{font-size:.9rem;line-height:1.8;margin:0 0 10px;}
+.site-footer ul{list-style:none;padding:0;margin:0;}
+.site-footer li{margin-bottom:8px;font-size:.9rem;}
+.site-footer a{color:#cfe0eb;}
+.site-footer a:hover,.site-footer a:focus-visible{color:#fff;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.16);
+  margin-top:36px;padding-top:20px;font-size:.82rem;color:#a9c2d3;
+  display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;
+}
+.back-top{
+  position:fixed;right:20px;bottom:26px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.15rem;
+  box-shadow:0 8px 20px rgba(20,64,95,.3);opacity:0;pointer-events:none;
+  transition:opacity .25s ease,transform .2s ease;z-index:60;
+}
+.back-top.show{opacity:1;pointer-events:auto;}
+.back-top:hover{transform:translateY(-3px);background:var(--accent);}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:28px;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  body{font-size:15.5px;}
+  .menu-toggle{display:inline-block;}
+  nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    display:none;box-shadow:0 14px 24px rgba(24,58,80,.1);
+  }
+  nav.open{display:block;}
+  nav ul{flex-direction:column;gap:0;padding:8px 20px 18px;}
+  nav ul li{border-bottom:1px solid var(--line);}
+  nav ul li:last-child{border-bottom:0;}
+  nav a{display:block;padding:13px 2px;border-bottom:0;}
+  .header-inner{position:relative;flex-wrap:wrap;}
+  .hero{padding:40px 0 36px;}
+  .hero-stats{gap:18px;}
+  .grid-3,.grid-2,.item-list{grid-template-columns:1fr;}
+  section{padding:44px 0;}
+  .footer-grid{grid-template-columns:1fr;gap:26px;}
+  .filter-note{margin-left:0;width:100%;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span><span class="txt">怪不得一晚上都是碰碰胡</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">牌型概览</a></li>
+        <li><a href="#principle">原理拆解</a></li>
+        <li><a href="#skills">留牌技巧</a></li>
+        <li><a href="#cases">实战案例</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#about">关于本站</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">牌型观察 · 实战复盘 · 心态管理</span>
+        <h1 id="heroTitle">怪不得一晚上都是碰碰胡，<em>看懂牌流里的暗线</em></h1>
+        <p class="lead">一晚上连着碰上好几把碰碰胡，往往不是手气简单两个字能解释。对子怎么留、什么时候该拆、牌桌上谁在放冲，都有可以复盘的线索。本站把碰碰胡的成型条件、留牌取舍和心理节奏拆开来讲，让你的每一局都留下可用的经验。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#principle">查看原理拆解</a>
+          <a class="btn btn-ghost" href="#cases">翻阅实战案例</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>4组</strong><span>碰碰胡基本刻子要求</span></div>
+          <div><strong>12类</strong><span>常见留对取舍场景</span></div>
+          <div><strong>6问</strong><span>新手最常问的疑惑</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=900&q=70" alt="牌桌上整齐排列的麻将牌，用于观察碰碰胡对子成型情况" loading="lazy" width="900" height="600">
+        <figcaption>对子密度高的手牌，往往意味着碰碰胡的可能性在悄悄上升。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="intro" aria-labelledby="introTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="introTitle">碰碰胡到底是什么牌型</h2>
+        <p>先把定义讲清楚，再谈为什么一晚上会反复遇到它。碰碰胡的核心只有一句话：四组刻子加一对将牌。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="tag">定义</span>
+          <h3>四刻一将的基本结构</h3>
+          <p>碰碰胡要求手牌最终由四组三张相同的牌（刻子）和一组对子（将牌）组成。刻子可以是自己摸齐的暗刻，也可以是碰出来的明刻。结构看着简单，实战中对子留与拆的取舍却最考验判断。</p>
+          <ul>
+            <li>四组刻子来源不限，明刻暗刻都算</li>
+            <li>将牌必须是两张相同的牌</li>
+            <li>不依赖顺子，因此对子数量是核心指标</li>
+          </ul>
+        </article>
+        <article class="card">
+          <span class="tag">对比</span>
+          <h3>和顺子型牌路的差别</h3>
+          <p>顺子型牌路看重的是牌与牌之间的间隔，碰碰胡看重的是同张牌的聚集程度。开局手里对子多、孤张搭子少，就该把思路往碰碰胡方向靠；反过来，顺子搭子密的手牌硬转碰碰胡，往往会越打越别扭。</p>
+          <ul>
+            <li>对子多、搭子少，偏向碰碰胡</li>
+            <li>连张多、对子散，偏向平胡</li>
+            <li>中局前应完成路线判断</li>
+          </ul>
+        </article>
+        <article class="card">
+          <span class="tag">直觉</span>
+          <h3>为什么感觉一晚上都在碰</h3>
+          <p>当一桌人都在追求快速听牌，对子被碰出的概率自然变高，牌局节奏会整体偏向碰碰胡。再加上碰牌会改变摸牌顺序，一次碰牌可能连锁影响后面几巡的进张，于是同一晚的牌流就显得格外集中。</p>
+          <ul>
+            <li>碰牌改变摸牌节奏</li>
+            <li>多人同时留对子会放大机会</li>
+            <li>牌流集中不等于运气被固定</li>
+          </ul>
+        </article>
+      </div>
+      <p class="pullquote">“怪不得一晚上都是碰碰胡”这句话背后，真正值得记录的是：谁在对子最多的时候做对了取舍。</p>
+    </div>
+  </section>
+
+  <section id="principle" aria-labelledby="principleTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="principleTitle">碰碰胡成型的三个关键原理</h2>
+        <p>理解原理之后，你会发现碰碰胡不是靠等，而是靠持续把牌桌信息翻译成自己的留牌决策。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card prose">
+          <h3>一、对子数量决定路线，不决定胜负</h3>
+          <p>开局如果手里有三对以上，碰碰胡的思路就值得纳入考虑。但要注意，<strong>对子多只是入场券</strong>，不是保证书。真正的判断点在于这些对子是否容易被打出：边张对子、字牌对子被碰出的概率通常更高，中张对子则需要更多耐心。</p>
+          <p>很多人一晚上频繁遇到碰碰胡，恰恰是因为他们把难碰的中张对子早早拆掉，只留下容易成刻的对子，于是听牌时手牌结构自然就偏向了碰碰胡。</p>
+        </article>
+        <article class="card prose">
+          <h3>二、碰牌会改变整桌的摸牌顺序</h3>
+          <p>碰牌不只是自己前进了一步，还会让下家少摸一张、让牌墙的分配节奏发生变化。一次看似普通的碰牌，可能让原本顺子路线的对手被迫改线。<strong>碰碰胡的价值之一，是它对牌桌节奏的扰动</strong>，这也是为什么一晚牌局里碰碰胡容易扎堆出现。</p>
+          <p>理解这一点后，碰牌前多问一句：这次碰，是让自己更接近听牌，还是仅仅打乱了别人？答案不同，选择就不同。</p>
+        </article>
+        <article class="card prose">
+          <h3>三、将牌的选择要留有余地</h3>
+          <p>碰碰胡的最后一步是将牌。很多人前面刻子推进顺利，却在将牌上卡住。稳妥的做法是<strong>在中局保留两到三种将牌可能</strong>，不要过早把唯一的一对将牌固定死。尤其是字牌对子，如果桌面上已经出现两张，剩下的两张就非常珍贵。</p>
+          <p>将牌留得活，听牌时就能根据场上形势选择更安全的等待方式，而不是被迫冒险。</p>
+        </article>
+        <article class="card prose">
+          <h3>四、安全牌意识不能丢</h3>
+          <p>碰碰胡成型快，但成型过程中往往会打出不少中张孤张，这些牌可能正是对手需要的关键张。<strong>追求碰碰胡的同时，必须同步评估放冲风险</strong>。中局后期如果发现桌面已有多组明刻，自己又迟迟没有听牌，就该考虑转为防守。</p>
+          <p>一晚上都是碰碰胡的牌局里，输赢往往不取决于谁胡得多，而取决于谁在关键巡目没有点炮。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" aria-labelledby="skillsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="skillsTitle">留牌与拆对的实用技巧</h2>
+        <p>下面这些场景，是碰碰胡路线里最常出现的取舍节点。按自己的手牌逐条对照，比死记口诀更有用。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="按技巧类型筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="keep">留对子</button>
+        <button class="chip" data-filter="drop">拆对子</button>
+        <button class="chip" data-filter="safe">防点炮</button>
+        <span class="filter-note" id="filterNote">当前显示 6 条技巧</span>
+      </div>
+      <div class="item-list" id="skillList">
+        <article class="item" data-cat="keep">
+          <h3>字牌对子优先保留</h3>
+          <p>字牌没有顺子搭子，一旦成对，唯一的出路就是碰或成刻。留下字牌对子，等于给碰碰胡路线多留一条明确通道，尤其是桌面上还没出现过的字牌。</p>
+          <span class="meta">留对子 · 开局至中局</span>
+        </article>
+        <article class="item" data-cat="keep">
+          <h3>边张对子比中张对子更值钱</h3>
+          <p>一、九这类边张对子，被打出的概率通常高于中间张。保留边张对子，碰出的机会更实在，也更容易在不惊动对手的情况下完成刻子。</p>
+          <span class="meta">留对子 · 全局适用</span>
+        </article>
+        <article class="item" data-cat="drop">
+          <h3>三对以上再谈碰碰胡</h3>
+          <p>只有一两个对子时，强行转碰碰胡通常得不偿失。对子数量不足，说明手牌更接近顺子结构，此时应顺着搭子走，而不是为了牌型牺牲进张效率。</p>
+          <span class="meta">拆对子 · 开局判断</span>
+        </article>
+        <article class="item" data-cat="drop">
+          <h3>中张重复对子要早做取舍</h3>
+          <p>手里同时有两三个中张对子，且迟迟碰不出，说明牌桌上这些牌被握得很紧。此时拆掉其中一组，换取更灵活的搭子，往往比死等更划算。</p>
+          <span class="meta">拆对子 · 中局调整</span>
+        </article>
+        <article class="item" data-cat="safe">
+          <h3>明刻多时优先打熟张</h3>
+          <p>当桌面上已经出现多组明刻，说明碰碰胡气息浓厚。自己若尚未听牌，应优先打出已出现过的熟张，减少点炮概率，等下一巡再找机会。</p>
+          <span class="meta">防点炮 · 中后期</span>
+        </article>
+        <article class="item" data-cat="keep">
+          <h3>将牌保留两种可能</h3>
+          <p>不要过早锁定唯一将牌。保留两种将牌可能，听牌时就能根据牌墙余量和桌面信息，选择更容易胡出的那一组，减少被对手卡住的概率。</p>
+          <span class="meta">留对子 · 听牌前</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="cases" aria-labelledby="casesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="casesTitle">三则实战复盘：那一晚的碰碰胡是怎么来的</h2>
+        <p>把牌局拆成可以复述的片段，才能在下一次遇到相似手牌时做出更快的判断。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="tag">复盘一</span>
+          <h3>字牌三对开局的顺推</h3>
+          <p>开局手里握着三组字牌对子，另有两组中张搭子。玩家选择先碰字牌，两巡内完成两组明刻，手牌结构迅速清晰。后续虽然中张对子迟迟未成，但凭借稳定的将牌保留，最终顺利听牌。</p>
+          <p><strong>要点：</strong>字牌对子是碰碰胡路线的稳定器，越早兑现越能锁定方向。</p>
+        </article>
+        <article class="card">
+          <span class="tag">复盘二</span>
+          <h3>中张对子死守的代价</h3>
+          <p>一位玩家手握四个中张对子，坚持不拆，结果连续多巡没有进张，反而被迫打出危险牌。对手在此期间完成了两次碰牌，节奏完全被打乱。</p>
+          <p><strong>要点：</strong>对子数量多不代表必须全留，进张效率下降时应及时调整路线。</p>
+        </article>
+        <article class="card">
+          <span class="tag">复盘三</span>
+          <h3>碰牌扰动的连锁效应</h3>
+          <p>一晚牌局中，一位玩家通过连续碰牌改变摸牌顺序，导致原本走顺子路线的对手多次摸到无效牌。几轮之后，整桌牌型明显向碰碰胡集中，正是“怪不得一晚上都是碰碰胡”的真实写照。</p>
+          <p><strong>要点：</strong>碰牌是节奏工具，用得好能放大自己的机会，也能压缩对手的空间。</p>
+        </article>
+      </div>
+      <div class="action-row">
+        <button class="act-btn" id="likeBtn" aria-pressed="false">👍 <span>点赞</span> <strong id="likeCount">128</strong></button>
+        <button class="act-btn" id="saveBtn" aria-pressed="false">☆ <span id="saveText">收藏本站</span></button>
+        <button class="act-btn" id="copyBtn">🔗 复制链接</button>
+        <button class="act-btn" id="shareBtn">📤 分享提示</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="faqTitle">碰碰胡常见问答</h2>
+        <p>把最容易混淆的几个问题一次讲透，减少实战中的犹豫。</p>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">碰碰胡一定比平胡难做吗？<span class="icon" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>不一定。碰碰胡的难度取决于手牌对子密度和桌面环境。如果开局对子集中、字牌对子多，碰碰胡反而可能比需要连续进张的顺子路线更快成型。关键在于是否及时判断路线，而不是预设哪种牌型更难。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">为什么一晚上总是遇到碰碰胡？<span class="icon" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>这与牌局节奏有关。碰牌会改变摸牌顺序，一次碰牌可能让后续多巡的进张分布发生变化。当一桌人都在留对子、频繁碰牌时，牌流自然更容易向碰碰胡集中。这种集中是节奏叠加的结果，而不是某一种固定的运气。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">手里只有一个对子，还要考虑碰碰胡吗？<span class="icon" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>通常不建议强求。对子数量太少时，转碰碰胡需要连续摸到多组对子，效率偏低。此时更合理的做法是顺着现有搭子走顺子路线，把对子当作普通将牌储备即可。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">暗刻和明刻在碰碰胡里有区别吗？<span class="icon" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>从牌型成立的角度看，两种刻子都可以。但在实战中，暗刻不会暴露信息，明刻会让对手更容易判断你的牌型。因此保留暗刻往往更有利于隐藏意图，尤其是在中局阶段。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">将牌应该什么时候确定？<span class="icon" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>建议在听牌前一到两巡再确定，过早固定将牌会减少调整空间。保留两种将牌可能，可以在听牌时根据牌墙余量和桌面信息选择更安全、更容易胡出的那一组。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">碰碰胡路线如何兼顾防守？<span class="icon" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>中局后期如果自己尚未听牌，而桌面明刻明显增多，应主动转向防守，优先打出熟张。碰碰胡的成型过程会打出不少中张孤张，这些牌正是对手可能需要的关键张，因此安全牌意识必须始终在线。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="aboutTitle">关于本站与内容说明</h2>
+        <p>这里记录的都是围绕碰碰胡的牌局观察与思路整理，适合希望把经验变成方法的牌友阅读。</p>
+      </div>
+      <div class="grid-2">
+        <div class="prose">
+          <p>本站以“怪不得一晚上都是碰碰胡”为切入点，持续整理碰碰胡牌型的成型条件、留牌取舍与心理节奏。内容以实战复盘为主，强调可复用的判断方式，而不是一次性的口诀。</p>
+          <p>如果你也遇到过整晚牌流集中、对子不断的情况，欢迎把牌局片段记录下来，对照本站的技巧分类重新推演一遍。很多看似玄妙的连续碰碰胡，复盘之后都能找到清晰的节奏线索。</p>
+        </div>
+        <div class="card">
+          <h3>阅读建议</h3>
+          <ul>
+            <li>先看原理拆解，建立对子数量的判断标准</li>
+            <li>再用技巧清单对照自己的手牌习惯</li>
+            <li>最后读实战复盘，理解碰牌对牌流的影响</li>
+            <li>问答部分适合快速补齐容易混淆的概念</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>怪不得一晚上都是碰碰胡</h3>
+        <p>围绕碰碰胡牌型的观察与实战复盘站点，帮助牌友把一晚上的牌局经验沉淀成可复用的判断方法。</p>
+        <p>碰碰胡技巧 · 牌型解析 · 心态与节奏管理</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#intro">牌型概览</a></li>
+          <li><a href="#principle">原理拆解</a></li>
+          <li><a href="#skills">留牌技巧</a></li>
+          <li><a href="#cases">实战案例</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>延伸阅读</h3>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#about">关于本站</a></li>
+          <li><a href="#skills">拆对子场景</a></li>
+          <li><a href="#cases">碰牌节奏复盘</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 怪不得一晚上都是碰碰胡 · 内容为牌局观察与思路整理</span>
+      <span>关键词：碰碰胡 · 麻将牌型 · 留牌技巧</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var menuToggle=document.getElementById('menuToggle');
+  var mainNav=document.getElementById('mainNav');
+  menuToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded',open?'true':'false');
+    menuToggle.textContent=open?'收起':'菜单';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.innerWidth<=768){
+        mainNav.classList.remove('open');
+        menuToggle.setAttribute('aria-expanded','false');
+        menuToggle.textContent='菜单';
+      }
+    });
+  });
+
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  var likeBtn=document.getElementById('likeBtn');
+  var likeCount=document.getElementById('likeCount');
+  var liked=false;
+  likeBtn.addEventListener('click',function(){
+    liked=!liked;
+    var n=parseInt(likeCount.textContent,10);
+    likeCount.textContent=liked?n+1:n-1;
+    likeBtn.classList.toggle('liked',liked);
+    likeBtn.setAttribute('aria-pressed',liked?'true':'false');
+    showToast(liked?'已点赞，感谢支持':'已取消点赞');
+  });
+
+  var saveBtn=document.getElementById('saveBtn');
+  var saveText=document.getElementById('saveText');
+  var saved=false;
+  saveBtn.addEventListener('click',function(){
+    saved=!saved;
+    saveBtn.classList.toggle('saved',saved);
+    saveBtn.setAttribute('aria-pressed',saved?'true':'false');
+    saveText.textContent=saved?'已收藏':'收藏本站';
+    saveBtn.firstChild.textContent=saved?'★ ':'☆ ';
+    showToast(saved?'收藏成功，可在浏览器书签查看':'已取消收藏');
+  });
+
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制');},function(){showToast('复制失败，请手动复制地址栏');});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');showToast('链接已复制');}catch(e){showToast('复制失败，请手动复制地址栏');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.share){
+      navigator.share({title:document.title,url:url}).catch(function(){});
+      showToast('分享面板已打开');
+    }else{
+      showToast('可复制页面链接分享给牌友');
+    }
+  });
+
+  var chips=document.querySelectorAll('.chip');
+  var items=document.querySelectorAll('#skillList .item');
+  var filterNote=document.getElementById('filterNote');
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      var key=chip.getAttribute('data-filter');
+      var shown=0;
+      items.forEach(function(item){
+        var match=key==='all'||item.getAttribute('data-cat')===key;
+        item.classList.toggle('hide',!match);
+        if(match)shown++;
+      });
+      filterNote.textContent='当前显示 '+shown+' 条技巧';
+    });
+  });
+
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var expanded=btn.getAttribute('aria-expanded')==='true';
+      document.querySelectorAll('.faq-q').forEach(function(other){
+        other.setAttribute('aria-expanded','false');
+        other.nextElementSibling.style.maxHeight=null;
+      });
+      if(!expanded){
+        btn.setAttribute('aria-expanded','true');
+        var panel=btn.nextElementSibling;
+        panel.style.maxHeight=panel.scrollHeight+'px';
+      }
+    });
+  });
+
+  var backTop=document.getElementById('backTop');
+  window.addEventListener('scroll',function(){
+    backTop.classList.toggle('show',window.scrollY>480);
+  },{passive:true});
+  backTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
